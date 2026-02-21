@@ -1,0 +1,205 @@
+/* Container for the whole product details page */
+.product-details-page {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Roboto', sans-serif;
+  padding: 20px;
+}
+
+/* Loader and failure views */
+.product-details-loader,
+.product-details-failure {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+.failure-content {
+  text-align: center;
+}
+
+.failure-img {
+  width: 300px;
+  max-width: 100%;
+}
+
+.continue-btn {
+  margin-top: 16px;
+  background-color: #0b69ff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Success view layout */
+.product-item-details {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.product-image {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+.details-pane {
+  margin-top: 20px;
+}
+
+.title {
+  color: #171f46;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.price {
+  color: #0b69ff;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 8px 0;
+}
+
+.rating-reviews {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 8px 0;
+}
+
+.rating {
+  background-color: #0b69ff;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.reviews {
+  color: #64748b;
+}
+
+.description {
+  margin: 12px 0;
+  line-height: 1.5;
+  color: #475569;
+}
+
+.label {
+  margin: 4px 0;
+  color: #475569;
+}
+
+.muted {
+  font-weight: 500;
+  color: #171f46;
+}
+
+.separator {
+  margin: 16px 0;
+}
+
+/* Quantity controls */
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.qty-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  color: #0b69ff;
+}
+
+.qty-count {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.add-to-cart-btn {
+  background-color: #0b69ff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Similar products section */
+.similar-products-section {
+  margin-top: 40px;
+}
+
+.similar-heading {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.similar-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+.similar-product-card {
+  width: 200px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.similar-img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.similar-title {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 8px 0 4px;
+}
+
+.similar-brand {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.similar-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.similar-price {
+  font-weight: 500;
+  color: #0b69ff;
+}
+
+.similar-rating {
+  font-size: 14px;
+  color: #171f46;
+}
+
+/* Responsive layout */
+@media screen and (min-width: 768px) {
+  .product-item-details {
+    flex-direction: row;
+    gap: 40px;
+  }
+
+  .details-pane {
+    flex: 1;
+  }
+}

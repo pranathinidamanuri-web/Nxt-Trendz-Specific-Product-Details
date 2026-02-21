@@ -1,0 +1,43 @@
+/* Write your CSS here */
+.similar-product-card {
+  width: 200px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 12px;
+  list-style-type: none;
+  background-color: #fff;
+}
+
+.similar-img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.similar-title {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 8px 0 4px;
+  color: #171f46;
+}
+
+.similar-brand {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.similar-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.similar-price {
+  font-weight: 500;
+  color: #0b69ff;
+}
+
+.similar-rating {
+  font-size: 14px;
+  color: #171f46;
+}
